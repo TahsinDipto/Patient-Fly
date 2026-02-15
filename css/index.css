@@ -1,0 +1,9 @@
+@font-face {
+    font-family: poppins;
+    src: url(../fonts/poppins.regular.ttf);
+}
+
+
+:root{
+    --main-color: #114a74;
+}
