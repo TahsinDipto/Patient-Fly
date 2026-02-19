@@ -9,9 +9,9 @@
     <link rel="icon" type="img" href="./img/logo2.png">
     <title>Patient Fly</title>
 </head>
-<body class="font-[poppins]">
+<body class="font-[poppins] bg-white" id="body">
     <nav class="relative">
-        <div class="container fixed top-[12px] left-[50%] -translate-x-[50%] z-3">
+        <div class="w-full backdrop-blur-md bg-white/70 fixed py-[12px] z-3">
             <div class="w-[1216px] mx-auto flex items-center justify-between">
                 <div>
                     <a href="#" class="">
@@ -31,7 +31,7 @@
                     <li><a href="#" class="text-sm hover:opacity-80">Contact</a></li>
                 </ul>
                 <div class="flex items-center gap-3">
-                    <button class="w-8 h-8 rounded-full bg-white/80 flex items-center justify-center rotate-[325deg] cursor-pointer"><i class="fa-regular fa-moon"></i></button>
+                    <button onclick="darkMode()"  class="w-8 h-8 rounded-full bg-white/80 flex items-center justify-center rotate-[325deg] border border-gray-200 cursor-pointer"><i class="fa-regular fa-moon"></i></button>
                     <div class="flex items-center gap-1 bg-white/80 rounded-full px-2 py-1 border border-slate-200">
                         <button class="text-xs px-2 py-1 rounded-full hover:cursor-pointer">BN</button>
                         <button class="text-xs px-2 py-1 rounded-full bg-red-600 text-white hover:cursor-pointer">EN</button>
@@ -39,9 +39,9 @@
                 </div>
             </div>
         </div>
-        <div class="w-full h-[80px] fixed top-0 left-0 z-2 overflow-hidden">
-            <div class="blur-xs bg-white/70 w-[120%] h-[120%]"></div>
-        </div>
+        <!-- <div class="w-full h-[80px] fixed top-0 left-0 z-2 overflow-hidden">
+            <div class="blur-lg bg-white/70 w-[120%] h-[120%]"></div>
+        </div> -->
     </nav>
     <!-- section-one -->
     <section class="relative h-[420px] w-full " >
@@ -59,7 +59,7 @@
     </section>
     <!-- section-two -->
     <section>
-        <div class="w-7xl mx-auto px-4 py-10">
+        <div class="w-7xl mx-auto px-4 py-10" id="section-two-p">
             <p>The Samitivej Hospital Bangladesh Office is witnessing a continuous rise in Bangladeshi patients seeking advanced medical treatment in Thailand. From complex surgical procedures to specialized medical consultations, patients receive complete assistance from Bangladesh, ensuring access to internationally recognized healthcare services with confidence and convenience.</p>
             <p class="mt-4">This authorized medical referral and information center in Bangladesh allows patients and their families to receive accurate guidance, professional consultation, and coordinated support without the need to travel abroad for initial medical arrangements.</p>
         </div>
@@ -67,7 +67,7 @@
     <!-- section-three -->
     <section>
         <div class="w-7xl mx-auto px-4 py-10">
-            <h2 class="text-3xl font-semibold mb-6">Why Choose the Samitivej Hospital Official Referral Office in Bangladesh?</h2>
+            <h2 class="text-3xl font-semibold mb-6" id="section-three-h">Why Choose the Samitivej Hospital Official Referral Office in Bangladesh?</h2>
             <p class="mb-4 text-gray-700 leading-relaxed">Samitivej Hospital is internationally recognized as one of Thailand’s leading hospitals for foreign patients. Accredited by the Joint Commission International (JCI) and aligned with WHO and UNICEF healthcare standards, the hospital is known for its advanced medical technology, experienced specialists, and patient-focused care approach.</p>
             <p class="mb-4 font-semibold text-gray-800">Through the Bangladesh-based medical referral center, patients can:</p>
             <ul class="list-disc ps-6 space-y-2 text-gray-700">
@@ -82,7 +82,7 @@
     <!-- section-four -->
     <section>
         <div class="w-7xl mx-auto px-4 py-10">
-            <h2 class="text-2xl font-semibold mb-4">Medical Referral & Patient Support Services</h2>
+            <h2 class="text-2xl font-semibold mb-4" id="section-four-h">Medical Referral & Patient Support Services</h2>
             <ul class="list-disc ps-6 space-y-2 text-gray-700">
                 <li>Medical consultation and case evaluation</li>
                 <li>Specialist doctor appointment scheduling in Thailand</li>
@@ -98,9 +98,9 @@
     <!-- section-five -->
     <section>
         <div class="w-7xl mx-auto px-4 py-10">
-            <h2 class="text-2xl font-semibold mb-4">Specialized Medical Centers Coordinated from Bangladesh</h2>
+            <h2 class="text-2xl font-semibold mb-4" id="section-five-h">Specialized Medical Centers Coordinated from Bangladesh</h2>
             <p class="mb-4 text-gray-700 leading-relaxed">Patients receive coordinated access to Samitivej Hospital's specialized medical departments through the Bangladesh referral office, ensuring seamless communication, accurate treatment planning, and timely medical support.</p>
-            <p class="mb-4 font-semibold text-gray-800">Key specialized medical centers include:</p>
+            <p class="mb-4 font-semibold text-gray-800" id="section-five-key">Key specialized medical centers include:</p>
             <ul class="list-disc ps-6 space-y-2 text-gray-700">
                 <li>Cardio, Neuro & Vascular Intervention Center</li>
                 <li>Newborn and Pediatric Surgery Center</li>
@@ -118,11 +118,11 @@
     <!-- section-six -->
     <section>
         <div class="w-7xl mx-auto px-4 py-10">
-            <h3 class="text-2xl font-semibold mb-4">Message from Bangladesh Office Management</h3>
+            <h3 class="text-2xl font-semibold mb-4" id="section-six-h">Message from Bangladesh Office Management</h3>
             <p class="mb-4 text-gray-700 leading-relaxed">Md. Saidur Rahman Niloy, CEO of the Samitivej Hospital Bangladesh Information Center, states:</p>
-            <div class="border-l-4 border-blue-600 pl-6 text-gray-700 leading-relaxed">
+            <div class="border-l-4 border-blue-600 pl-6 text-gray-700 leading-relaxed" id="section-six-border">
                 <p class="italic">“Over the past year, we have observed a significant increase in Bangladeshi patients traveling to Thailand for medical treatment. Trust in Samitivej Hospital's expertise, combined with the convenience of a reliable referral office in Bangladesh, has created meaningful support for patients and their families.”</p>
-                <h6 class="mt-4 font-semibold text-gray-900">— Md. Saidur Rahman Niloy</h6>
+                <h6 class="mt-4 font-semibold text-gray-900" id="section-six-name">— Md. Saidur Rahman Niloy</h6>
                 <p class="text-sm text-gray-600">CEO, Samitivej Hospital Bangladesh Information Center</p>
             </div>
         </div>
@@ -130,42 +130,42 @@
     <!-- section-seven -->
     <section>
         <div class="w-7xl mx-auto px-4 py-10">
-            <h4 class="text-2xl font-semibold mb-4"><a href="#" class="hover:underline">Samitivej Hospital Bangladesh</a> Support Offices</h4>
+            <h4 class="text-2xl font-semibold mb-4" id="section-seven-h"><a href="#" class="hover:underline">Samitivej Hospital Bangladesh</a> Support Offices</h4>
             <div class="grid grid-cols-3 gap-6">
-                <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm text-sm">
-                    <h6 class="font-semibold text-base mb-2">Primary Office - Banani</h6>
+                <div class="border border-gray-200 rounded-lg p-5 shadow-sm text-sm" id="seven-card1">
+                    <h6 class="font-semibold text-base mb-2" id="seven-card-h1">Primary Office - Banani</h6>
                     <p class="text-blue-600 hover:underline cursor-pointer" id="map-call-1" onclick="showMap1()">Flat-2B, House-88, Road-17/A, Block-E</p>
-                    <p>Banani, Dhaka-1213</p>
-                    <p class="mt-2">Hotline: +880 1929 559911</p>
-                    <p>WhatsApp: +880 1929 559922</p>
+                    <p id="seven-card1-p1">Banani, Dhaka-1213</p>
+                    <p id="seven-card1-p2" class="mt-2">Hotline: +880 1929 559911</p>
+                    <p id="seven-card1-p3">WhatsApp: +880 1929 559922</p>
                 </div>
-                <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm text-sm">
-                    <h6 class="font-semibold text-base mb-2">Uttara Office</h6>
+                <div class="border border-gray-200 rounded-lg p-5 shadow-sm text-sm" id="seven-card2">
+                    <h6 class="font-semibold text-base mb-2" id="seven-card-h2">Uttara Office</h6>
                     <p class="text-blue-600 hover:underline cursor-pointer" id="map-call-2" onclick="showMap2()">Flat-A1, House-06, Road-11</p>
-                    <p>Sector-01, Uttara, Dhaka-1230</p>
-                    <p class="mt-2">Hotline: +880 1929 559911</p>
-                    <p>WhatsApp: +880 1929 559922</p>
+                    <p id="seven-card2-p1">Sector-01, Uttara, Dhaka-1230</p>
+                    <p id="seven-card2-p2" class="mt-2">Hotline: +880 1929 559911</p>
+                    <p id="seven-card2-p3">WhatsApp: +880 1929 559922</p>
                 </div>
-                <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm text-sm">
-                    <h6 class="font-semibold text-base mb-2">Dhanmondi Office</h6>
+                <div class="border border-gray-200 rounded-lg p-5 shadow-sm text-sm" id="seven-card3">
+                    <h6 class="font-semibold text-base mb-2" id="seven-card-h3">Dhanmondi Office</h6>
                     <p class="text-blue-600 hover:underline cursor-pointer" id="map-call-3" onclick="showMap3()">East Side, 3rd Floor, 56 Lake Circus</p>
-                    <p>Panthapath West, Kalabagan, Dhaka-1205</p>
-                    <p class="mt-2">Hotline: +880 1929 559911</p>
-                    <p>WhatsApp: +880 1929 559922</p>
+                    <p id="seven-card3-p1">Panthapath West, Kalabagan, Dhaka-1205</p>
+                    <p id="seven-card3-p2" class="mt-2">Hotline: +880 1929 559911</p>
+                    <p id="seven-card3-p3">WhatsApp: +880 1929 559922</p>
                 </div>
-                <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm text-sm">
-                    <h6 class="font-semibold text-base mb-2">Sylhet Office</h6>
+                <div class="border border-gray-200 rounded-lg p-5 shadow-sm text-sm" id="seven-card4">
+                    <h6 class="font-semibold text-base mb-2" id="seven-card-h4">Sylhet Office</h6>
                     <p class="text-blue-600 hover:underline cursor-pointer" id="map-call-4" onclick="showMap4()">1st Floor, Mohammadi Mansion beside Oasis Hospital</p>
-                    <p>Subhanighat, Biswa Road, Sylhet-3100</p>
-                    <p class="mt-2">Hotline: +880 1929 559911</p>
-                    <p>WhatsApp: +880 1929 559922</p>
+                    <p id="seven-card4-p1">Subhanighat, Biswa Road, Sylhet-3100</p>
+                    <p id="seven-card4-p2" class="mt-2">Hotline: +880 1929 559911</p>
+                    <p id="seven-card4-p3">WhatsApp: +880 1929 559922</p>
                 </div>
-                <div class="bg-white border border-gray-200 rounded-lg p-5 shadow-sm text-sm">
-                    <h6 class="font-semibold text-base mb-2">Chittagong Office</h6>
+                <div class="border border-gray-200 rounded-lg p-5 shadow-sm text-sm" id="seven-card5">
+                    <h6 class="font-semibold text-base mb-2" id="seven-card-h5">Chittagong Office</h6>
                     <p class="text-blue-600 hover:underline cursor-pointer" id="map-call-5" onclick="showMap5()">Muztakim Plaza, 2nd Floor, 66 Momin Road</p>
-                    <p>Jamalkhan, Chittagong-4000</p>
-                    <p class="mt-2">Hotline: +880 1929 559911</p>
-                    <p>WhatsApp: +880 1929 559922</p>
+                    <p id="seven-card5-p1">Jamalkhan, Chittagong-4000</p>
+                    <p id="seven-card5-p2" class="mt-2">Hotline: +880 1929 559911</p>
+                    <p id="seven-card5-p3">WhatsApp: +880 1929 559922</p>
                 </div>
             </div>
             <div>
@@ -190,7 +190,7 @@
     <!-- section-eight -->
     <section>
         <div class="w-7xl mx-auto px-4 py-10">
-            <h4 class="text-3xl font-semibold mb-4">
+            <h4 class="text-3xl font-semibold mb-4" id="section-eight-h">
                 <a href="#">Learn More</a>
             </h4>
             <p class="text-gray-700 mb-8 w-3xl">For official updates, patient information, and medical coordination support, connect with the Samitivej Hospital Bangladesh team through the verified social media channels below.</p>
@@ -227,35 +227,35 @@
     <!-- section-nine -->
     <section>
         <div class="w-7xl mx-auto px-4 py-10">
-            <h4 class="text-3xl font-semibold mb-4">Frequently Asked Questions</h4>
+            <h4 class="text-3xl font-semibold mb-4" id="section-nine-h">Frequently Asked Questions</h4>
             <p class="text-gray-700 mb-8 w-3xl">Below are some common questions patients and families ask regarding the Samitivej Hospital Bangladesh Referral Office and the medical support services provided.</p>
             <div class="pb-[56px]">
                 <!-- work is not completed -->
-                <div onclick="funInfo1()" class="hover:cursor-pointer text-gray-900 font-medium text-base rounded-xl bg-white border border-gray-200 p-6 transition hover:shadow-sm">
+                <div onclick="funInfo1()" id="nine-card-1" class="hover:cursor-pointer text-gray-900 font-medium text-base rounded-xl bg-white border border-gray-200 p-6 transition hover:shadow-sm">
                     <div class="flex items-center justify-between">
-                        <p class="font-semibold">Is this an official medical referral office in Bangladesh?</p>
+                        <p class="font-semibold" id="section-nine-card-h1">Is this an official medical referral office in Bangladesh?</p>
                         <p class="text-xl font-light text-gray-500">+</p>
                     </div>
                     <div class="pt-4 mt-4 border-t border-gray-200" id="info-p-1" style="display: none;">
-                        <p class="text-gray-700 leading-relaxed">Yes, it operates as an authorized medical referral and information center supporting patients in Bangladesh, working in coordination with Samitivej Hospital in Thailand.</p>
+                        <p class="text-gray-700 leading-relaxed" id="section-nine-p1">Yes, it operates as an authorized medical referral and information center supporting patients in Bangladesh, working in coordination with Samitivej Hospital in Thailand.</p>
                     </div>
                 </div>
-                <div onclick="funInfo2()" class="mt-5 hover:cursor-pointer text-gray-900 font-medium text-base rounded-xl bg-white border border-gray-200 p-6 transition hover:shadow-sm">
+                <div onclick="funInfo2()" id="nine-card-2" class="mt-5 hover:cursor-pointer text-gray-900 font-medium text-base rounded-xl bg-white border border-gray-200 p-6 transition hover:shadow-sm">
                     <div class="flex items-center justify-between">
-                        <p class="font-semibold">Can patients consult Thailand-based doctors from Bangladesh?</p>
+                        <p class="font-semibold" id="section-nine-card-h2">Can patients consult Thailand-based doctors from Bangladesh?</p>
                         <p class="text-xl font-light text-gray-500">+</p>
                     </div>
                     <div class="pt-4 mt-4 border-t border-gray-200" id="info-p-2" style="display: none;">
-                        <p class="text-gray-700 leading-relaxed">Yes, patients can consult Thailand-based doctors through online consultations and telemedicine services, allowing medical opinions and guidance without traveling abroad.</p>
+                        <p class="text-gray-700 leading-relaxed" id="section-nine-p2">Yes, patients can consult Thailand-based doctors through online consultations and telemedicine services, allowing medical opinions and guidance without traveling abroad.</p>
                     </div>
                 </div>
-                <div onclick="funInfo3()" class="mt-5 hover:cursor-pointer text-gray-900 font-medium text-base rounded-xl bg-white border border-gray-200 p-6 transition hover:shadow-sm">
+                <div onclick="funInfo3()" id="nine-card-3" class="mt-5 hover:cursor-pointer text-gray-900 font-medium text-base rounded-xl bg-white border border-gray-200 p-6 transition hover:shadow-sm">
                     <div class="flex items-center justify-between">
-                        <p class="font-semibold">Does the office assist with Thai medical visas?</p>
+                        <p class="font-semibold" id="section-nine-card-h3">Does the office assist with Thai medical visas?</p>
                         <p class="text-xl font-light text-gray-500">+</p>
                     </div>
                     <div class="pt-4 mt-4 border-t border-gray-200" id="info-p-3" style="display: none;">
-                        <p class="text-gray-700 leading-relaxed">Yes, complete Thai medical visa processing support is provided, including documentation assistance, appointment confirmation, and coordination related to hospital admission.</p>
+                        <p class="text-gray-700 leading-relaxed" id="section-nine-p3">Yes, complete Thai medical visa processing support is provided, including documentation assistance, appointment confirmation, and coordination related to hospital admission.</p>
                     </div>
                 </div>
             </div>
